@@ -1,0 +1,5 @@
+{
+  "name": "HeliosGrid Tech Demo",
+  "description": "A 3D interactive tech demo for a decentralized energy trading platform, featuring real-time blockchain visualization, RL agent explainability, and renewable energy tokenomics.",
+  "requestFramePermissions": []
+}
